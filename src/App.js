@@ -1,23 +1,26 @@
-import logo from './logo.svg';
 import './App.css';
+import Header from './components/Header';
+import Hero from './components/Hero';
+import Footer from './components/Footer';
+import Features from './components/Features';
+import Stats from "./components/Stats";
+import Testimonials from "./components/Testimonials";
+import CTA from "./components/CTA";
+import Contact from "./components/Contact";
+
+
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <Header />
+      <Hero />
+      <Features />
+      <Stats />
+      <Testimonials />
+      <CTA />
+      <Contact />
+      <Footer />
     </div>
   );
 }
